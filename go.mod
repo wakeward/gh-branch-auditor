@@ -1,9 +1,9 @@
 module github.com/wakeward/gh-branch-auditor
 
-go 1.26.11
+go 1.27
 
 require (
-	github.com/cli/go-gh/v2 v2.17.0
+	github.com/cli/go-gh/v2 v2.17.1
 	github.com/google/go-github/v62 v62.0.0
 	github.com/spf13/cobra v1.10.2
 )
